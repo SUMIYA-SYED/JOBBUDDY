@@ -227,7 +227,7 @@ MIT License — Free for personal & academic use.
 
 ## 🧑‍💻 Author
 
-**JOHNNY (JobBuddy Developer)**
+**SYED SUMIYA (JobBuddy Developer)**
 AI • ML • NLP • Python • Streamlit
 
 ---
